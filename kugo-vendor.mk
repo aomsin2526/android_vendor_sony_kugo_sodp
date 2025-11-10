@@ -13,20 +13,22 @@ PRODUCT_COPY_FILES += \
     vendor/sony/kugo/proprietary/vendor/etc/acdbdata/Sony_loire_Hdmi_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Sony_loire_Hdmi_cal.acdb \
     vendor/sony/kugo/proprietary/vendor/etc/acdbdata/Sony_loire_Headset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Sony_loire_Headset_cal.acdb \
     vendor/sony/kugo/proprietary/vendor/etc/acdbdata/Sony_loire_Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Sony_loire_Speaker_cal.acdb \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_common.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_common.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_cpp_liveshot.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_cpp_liveshot.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_cpp_preview.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_cpp_preview.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_cpp_snapshot.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_cpp_snapshot.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_cpp_video.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_cpp_video.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_default_preview.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_default_preview.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_default_video.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_default_video.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_postproc.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_postproc.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_preview.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_preview.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_snapshot.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_snapshot.so \
-    vendor/sony/kugo/proprietary/odm/lib/libchromatix_imx241_video.so:$(TARGET_COPY_OUT_ODM)/lib/libchromatix_imx241_video.so \
-    vendor/sony/kugo/proprietary/odm/lib/libmmcamera_imx241.so:$(TARGET_COPY_OUT_ODM)/lib/libmmcamera_imx241.so \
     vendor/sony/kugo/proprietary/vendor/firmware/touch_module_id_0xa0.img:$(TARGET_COPY_OUT_VENDOR)/firmware/touch_module_id_0xa0.img \
     vendor/sony/kugo/proprietary/vendor/firmware/touch_module_id_0xa1.img:$(TARGET_COPY_OUT_VENDOR)/firmware/touch_module_id_0xa1.img \
-    vendor/sony/kugo/proprietary/vendor/firmware/touch_module_id_0xa2.img:$(TARGET_COPY_OUT_VENDOR)/firmware/touch_module_id_0xa2.img \
-    vendor/sony/kugo/proprietary/vendor/bin/hvdcp_opti:$(TARGET_COPY_OUT_VENDOR)/bin/hvdcp_opti \
-    vendor/sony/kugo/proprietary/vendor/bin/qns:$(TARGET_COPY_OUT_VENDOR)/bin/qns
+    vendor/sony/kugo/proprietary/vendor/firmware/touch_module_id_0xa2.img:$(TARGET_COPY_OUT_VENDOR)/firmware/touch_module_id_0xa2.img
+
+PRODUCT_PACKAGES += \
+    libchromatix_imx241_common \
+    libchromatix_imx241_cpp_liveshot \
+    libchromatix_imx241_cpp_preview \
+    libchromatix_imx241_cpp_snapshot \
+    libchromatix_imx241_cpp_video \
+    libchromatix_imx241_default_preview \
+    libchromatix_imx241_default_video \
+    libchromatix_imx241_postproc \
+    libchromatix_imx241_preview \
+    libchromatix_imx241_snapshot \
+    libchromatix_imx241_video \
+    libmmcamera_imx241 \
+    hvdcp_opti \
+    qns
